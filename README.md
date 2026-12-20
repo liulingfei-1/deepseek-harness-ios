@@ -216,4 +216,6 @@ Vendor/                固定的上游/兼容实现与补丁
 
 本项目整体采用 [GNU General Public License v3.0](LICENSE)。项目整合并修改了 GPLv3 的 on-device iSH 与 OpenMinis 组件；iSH 的附加分发条款保存在 [LICENSES/ISH-LICENSE.IOS](LICENSES/ISH-LICENSE.IOS)，完整上游声明见 [LICENSES/ISH-LICENSE.md](LICENSES/ISH-LICENSE.md)。分发源代码或构建产物前，请同时阅读 [Third-Party Notices](THIRD_PARTY_NOTICES.md)，并履行对应的源码提供与通知义务。
 
+由 liulingfei-1 原创且不属于上游或第三方组件的内容，另按 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC-1.0) 授权。该文件不改变本仓库中 GPLv3、iSH、OpenMinis 或其他第三方内容的原有许可。
+
 特别感谢 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)、[OpenMinis](https://github.com/OpenMinis/OpenMinis) 与 [iSH ARM64](https://github.com/OpenMinis/ish-arm64) 的开源工作。
